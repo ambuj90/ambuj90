@@ -129,12 +129,8 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ambuj90&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Ambuj's GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ambuj90&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top languages">
-
 <img src="https://streak-stats.demolab.com?user=ambuj90&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub streak">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ambuj90&theme=github-compact&hide_border=true&bg_color=0d1117&color=7ee2b8&line=7cc4ff&point=ffffff" alt="Contribution graph">
 
 </div>
 
