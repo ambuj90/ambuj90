@@ -2,7 +2,9 @@
 
 # Hi, I'm Ambuj Sharma 👋
 
-### Full-Stack & AI Developer · React · Next.js · Node.js · WordPress
+### Full Stack Developer & Team Lead · React · Next.js · Node.js · MongoDB · TypeScript
+
+**Building AI-powered applications and real-world projects.**
 
 I build web apps end to end, from React and Next.js frontends to Node.js APIs, and connect them to **AI, payments, email and third-party APIs** so they work as real business tools.
 
@@ -80,7 +82,8 @@ I build web apps end to end, from React and Next.js frontends to Node.js APIs, a
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[DevTrack](https://github.com/ambuj90/devtrack)** | Job-application tracker with a wishlist → offer pipeline, secure httpOnly-cookie auth, tests and CI. Built on YouTube. | Next.js · TypeScript · Tailwind · Express · MongoDB · Vitest |
+| **[InvoiceFlow](https://github.com/ambuj90/invoiceflow)** · [demo](https://invoiceflow-gold-sigma.vercel.app/) · [video](https://www.youtube.com/watch?v=9U54mJzQKuk) | Invoicing for freelancers and small businesses: GST-ready invoices and estimates, live-preview editor, PDF export, share links, payment tracking. Built with AI on YouTube. | Next.js · TypeScript · Tailwind · MongoDB |
+| **[DevTrack](https://github.com/ambuj90/devtrack)** · [video](https://www.youtube.com/watch?v=FYdWgUbJ0pA) | Job-application tracker with a wishlist → offer pipeline, secure httpOnly-cookie auth, tests and CI. Built on YouTube. | Next.js · TypeScript · Tailwind · Express · MongoDB · Vitest |
 | **[NexaAI React Template](https://github.com/ambuj90/nexaai-react-template)** · [demo](https://ambuj90.github.io/nexaai-react-template/) | Open-source AI SaaS landing template: 12 sections, light and dark themes, token-driven design system. | React · Vite · Tailwind |
 | **[Real-Time Chat App](https://github.com/ambuj90/realtime-chat-app)** | Rooms, live messaging, typing indicators, file sharing, message search and JWT auth. | React · Node.js · Socket.IO · MongoDB |
 | **[Personal Finance App](https://github.com/ambuj90/Radcred-mobile-app)** | Budgets, savings goals, credit health, loan calculators and **AI financial advice**. | React Native · Expo · Express · MongoDB · Claude AI |
@@ -114,6 +117,22 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 [Sunny Diamonds](https://sunnydiamonds.com/) (e-commerce)
 
 → **[All case studies](https://ambujsharma.com/case-studies/)**
+
+## 📺 Latest YouTube videos
+
+<!-- YOUTUBE:START -->
+- [Watch on YouTube](https://www.youtube.com/@ambujsharma7642)
+<!-- YOUTUBE:END -->
+
+➡️ **[More on my YouTube channel](https://www.youtube.com/@ambujsharma7642)**
+
+## ✍️ Latest blog posts
+
+<!-- BLOG-POST-LIST:START -->
+- [Read the blog](https://ambujsharma.com/blog/)
+<!-- BLOG-POST-LIST:END -->
+
+➡️ **[All articles on ambujsharma.com](https://ambujsharma.com/blog/)**
 
 ## 🎥 Build Modern Web Apps with AI (YouTube series)
 
