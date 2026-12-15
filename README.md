@@ -129,7 +129,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Read the blog](https://ambujsharma.com/blog/)
+- [How to Get a Free Gemini API Key in Google AI Studio &lpar;and Keep It Safe&rpar;](https://ambujsharma.com/blog/free-gemini-api-key-google-ai-studio/)
+- [Nod by n8n: How to Install the Free Open-Source AI Agent on Mac and Windows](https://ambujsharma.com/blog/nod-n8n-ai-agent-install-guide/)
+- [Is AI Making You a Worse Developer? What the Research Says &lpar;and 3 Habits&rpar;](https://ambujsharma.com/blog/is-ai-making-you-a-worse-developer/)
+- [How I Built a Full-Stack App with Claude: InvoiceFlow &lpar;Next.js + MongoDB&rpar;](https://ambujsharma.com/blog/build-full-stack-app-with-claude-invoiceflow/)
+- [Works Locally but Not on Vercel? 4 Fixes for Next.js, Express and MongoDB](https://ambujsharma.com/blog/works-locally-breaks-on-vercel-fix/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ **[All articles on ambujsharma.com](https://ambujsharma.com/blog/)**
