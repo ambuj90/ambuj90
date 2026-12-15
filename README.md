@@ -121,7 +121,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
-- [Watch on YouTube](https://www.youtube.com/@ambujsharma7642)
+- [AI को Password दोगे? 🔐 Nod AI Agent &lpar;n8n&rpar; हिंदी में #shorts](https://www.youtube.com/shorts/hwOy6NYCH7M)
+- [Build a Real Full-Stack App with AI &lpar;Claude&rpar; | Next.js + MongoDB | Part 1](https://www.youtube.com/watch?v=9U54mJzQKuk)
+- [Nod AI Agent हिंदी में | n8n का FREE Open-Source AI Agent – पूरा Setup &lpar;Mac + Windows&rpar;](https://www.youtube.com/watch?v=z_G_ruJ3UZ0)
+- [Works Locally, Breaks on Vercel? 4 Fixes &lpar;Next.js + Express&rpar; #shorts](https://www.youtube.com/shorts/v5066cS3L8k)
+- [Is AI Making You a WORSE Developer? 😳 #shorts](https://www.youtube.com/shorts/_Hb4aDnFqOo)
 <!-- YOUTUBE:END -->
 
 ➡️ **[More on my YouTube channel](https://www.youtube.com/@ambujsharma7642)**
