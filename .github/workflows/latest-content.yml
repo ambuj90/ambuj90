@@ -12,17 +12,25 @@ jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Latest blog posts from ambujsharma.com
         uses: gautamkrishnar/blog-post-workflow@v1
+        continue-on-error: true
         with:
           feed_list: "https://ambujsharma.com/feed/"
           max_post_count: 5
+          user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          retry_count: 5
+          retry_wait_time: 20
           commit_message: "Update latest blog posts"
       - name: Latest YouTube videos
         uses: gautamkrishnar/blog-post-workflow@v1
+        continue-on-error: true
         with:
           comment_tag_name: "YOUTUBE"
           feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCf00uWzxa-Ji5xKv2-CA3dw"
           max_post_count: 5
+          user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          retry_count: 5
+          retry_wait_time: 20
           commit_message: "Update latest YouTube videos"
