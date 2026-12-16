@@ -82,7 +82,7 @@ I build web apps end to end, from React and Next.js frontends to Node.js APIs, a
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[InvoiceFlow](https://github.com/ambuj90/invoiceflow)** · [demo](https://invoiceflow-gold-sigma.vercel.app/) · [video](https://www.youtube.com/watch?v=9U54mJzQKuk) | Invoicing for freelancers and small businesses: GST-ready invoices and estimates, live-preview editor, PDF export, share links, payment tracking. Built with AI on YouTube. | Next.js · TypeScript · Tailwind · MongoDB |
+| **[InvoiceFlow](https://github.com/ambuj90/invoiceflow)** · [demo](https://invoiceflow.ambujsharma.com/) · [video](https://www.youtube.com/watch?v=9U54mJzQKuk) | Invoicing for freelancers and small businesses: GST-ready invoices and estimates, live-preview editor, PDF export, share links, payment tracking. Built with AI on YouTube. | Next.js · TypeScript · Tailwind · MongoDB |
 | **[DevTrack](https://github.com/ambuj90/devtrack)** · [video](https://www.youtube.com/watch?v=FYdWgUbJ0pA) | Job-application tracker with a wishlist → offer pipeline, secure httpOnly-cookie auth, tests and CI. Built on YouTube. | Next.js · TypeScript · Tailwind · Express · MongoDB · Vitest |
 | **[NexaAI React Template](https://github.com/ambuj90/nexaai-react-template)** · [demo](https://ambuj90.github.io/nexaai-react-template/) | Open-source AI SaaS landing template: 12 sections, light and dark themes, token-driven design system. | React · Vite · Tailwind |
 | **[Real-Time Chat App](https://github.com/ambuj90/realtime-chat-app)** | Rooms, live messaging, typing indicators, file sharing, message search and JWT auth. | React · Node.js · Socket.IO · MongoDB |
