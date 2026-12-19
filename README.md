@@ -121,11 +121,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [n8n से पहला automation, बिना एक line code 🤯 #shorts](https://www.youtube.com/shorts/OvyMsLkp_Yc)
+- [n8n Tutorial in Hindi: अपना पहला Automation बनाइए &lpar;बिना Code, 8 Steps&rpar;](https://www.youtube.com/watch?v=JS-F5DLthl0)
 - [I Built 3 Real Apps with AI &lpar;All Live&rpar; #shorts](https://www.youtube.com/shorts/cp-6rhhVueY)
 - [Gemini API Key FREE में कैसे लें? 🔑 Google AI Studio API Key #shorts](https://www.youtube.com/shorts/xaDJVBlR77g)
 - [AI Generates Code vs. A Developer Using AI &lpar;React&rpar; #shorts](https://www.youtube.com/shorts/Jpq26zec-jo)
-- [यह नया AI एजेंट आपके कंप्यूटर पर सारे काम खुद करेगा](https://www.youtube.com/watch?v=z_G_ruJ3UZ0)
-- [AI को Password दोगे? 🔐 Nod AI Agent &lpar;n8n&rpar; हिंदी में #shorts](https://www.youtube.com/shorts/hwOy6NYCH7M)
 <!-- YOUTUBE:END -->
 
 ➡️ **[More on my YouTube channel](https://www.youtube.com/@ambujsharma7642)**
