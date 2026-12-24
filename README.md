@@ -121,11 +121,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [AI अब 24 घंटे काम करेगा? Developers की नौकरी का क्या? 😳 #shorts](https://www.youtube.com/shorts/o_LJFS0aGIA)
 - [n8n webhook खुला है? कोई भी नकली order भेज सकता है 🔐 #shorts](https://www.youtube.com/shorts/9LiWUZ_x6TI)
 - [Claude Opus 5.6 aa gaya! Daam wahi, Free users ko bhi 🔥 #shorts](https://www.youtube.com/shorts/XYoLVbEx4Gg)
 - [क्या आप भी manually Google Sheets भरते हैं? यह देखें](https://www.youtube.com/watch?v=t9d72CmaDFA)
 - [Laptop पर FREE AI Coding? Meta Muse Glimmer 1.5 🔥 #shorts](https://www.youtube.com/shorts/KClW9cbsK00)
-- [n8n AI Agent Tutorial in Hindi: हर Click के साथ, 0 से Live](https://www.youtube.com/watch?v=JGBSmjvwOQs)
 <!-- YOUTUBE:END -->
 
 ➡️ **[More on my YouTube channel](https://www.youtube.com/@ambujsharma7642)**
