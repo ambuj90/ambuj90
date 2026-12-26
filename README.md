@@ -121,11 +121,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [कौन सा Lead HOT है? AI बताएगा 🔥 n8n + Gemini #shorts](https://www.youtube.com/shorts/qQGLLoNV2-Y)
 - [AI को AI चला रहा है? इंसान सिर्फ़ 3% 😳 #shorts](https://www.youtube.com/shorts/WJS4jT_t158)
 - [n8n + AI से Lead Management System बनाओ | Step by Step | Google Sheets + Gemini | Free &lpar;Hindi&rpar;](https://www.youtube.com/watch?v=nQZZId8n7z8)
 - [AI अब 24 घंटे काम करेगा? Developers की नौकरी का क्या? 😳 #shorts](https://www.youtube.com/shorts/o_LJFS0aGIA)
 - [n8n webhook खुला है? कोई भी नकली order भेज सकता है 🔐 #shorts](https://www.youtube.com/shorts/9LiWUZ_x6TI)
-- [Claude Opus 5.6 aa gaya! Daam wahi, Free users ko bhi 🔥 #shorts](https://www.youtube.com/shorts/XYoLVbEx4Gg)
 <!-- YOUTUBE:END -->
 
 ➡️ **[More on my YouTube channel](https://www.youtube.com/@ambujsharma7642)**
