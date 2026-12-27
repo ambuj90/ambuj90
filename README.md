@@ -133,11 +133,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## ✍️ Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [AI Lead Management System with n8n, Gemini and Google Sheets &lpar;Free, No Code&rpar;](https://ambujsharma.com/blog/ai-lead-management-n8n-gemini/)
 - [n8n Google Sheets Tutorial: Save Form Data, Skip Duplicates &lpar;No Code&rpar;](https://ambujsharma.com/blog/n8n-google-sheets-tutorial/)
 - [Build Your First Automation in n8n: 8 Easy Steps, No Code](https://ambujsharma.com/blog/first-automation-n8n/)
 - [10,000 Developers Saw My daily.dev Posts in One Week. Here’s What Worked &lpar;Real Numbers&rpar;](https://ambujsharma.com/blog/daily-dev-first-week-real-numbers/)
 - [Vibe Coding an MVP? 9 Tests Every Founder Should Run Before Launch &lpar;No Code Needed&rpar;](https://ambujsharma.com/blog/vibe-coding-mvp-tests/)
-- [How to Get a Free Gemini API Key in Google AI Studio &lpar;and Keep It Safe&rpar;](https://ambujsharma.com/blog/free-gemini-api-key-google-ai-studio/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ **[All articles on ambujsharma.com](https://ambujsharma.com/blog/)**
