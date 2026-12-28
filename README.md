@@ -121,11 +121,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
-- [n8n + AI से Lead Management System बनाओ | Step by Step | Google Sheets + Gemini | Free &lpar;Hindi&rpar;](https://www.youtube.com/watch?v=nQZZId8n7z8)
+- [AI ने काम कर दिया, पर बदला क्या? 😳 OpenAI को भी आधा ही पता! #shorts](https://www.youtube.com/shorts/EaLQSCfzCrI)
+- [1 कुर्सी, 2 Booking 😳 n8n से Appointment Booking System बनाओ &lpar;Hindi&rpar;](https://www.youtube.com/watch?v=HxfspufhRNA)
+- [हर लीड का भविष्य अब AI बताएगा Hot या Cold](https://www.youtube.com/watch?v=nQZZId8n7z8)
 - [कौन सा Lead HOT है? AI बताएगा 🔥 n8n + Gemini #shorts](https://www.youtube.com/shorts/qQGLLoNV2-Y)
 - [AI को AI चला रहा है? इंसान सिर्फ़ 3% 😳 #shorts](https://www.youtube.com/shorts/WJS4jT_t158)
-- [AI अब 24 घंटे काम करेगा? Developers की नौकरी का क्या? 😳 #shorts](https://www.youtube.com/shorts/o_LJFS0aGIA)
-- [n8n webhook खुला है? कोई भी नकली order भेज सकता है 🔐 #shorts](https://www.youtube.com/shorts/9LiWUZ_x6TI)
 <!-- YOUTUBE:END -->
 
 ➡️ **[More on my YouTube channel](https://www.youtube.com/@ambujsharma7642)**
