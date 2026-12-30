@@ -121,11 +121,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [Gemini के अंदर Claude?! 🤯 A, B या C? #shorts](https://www.youtube.com/shorts/_lnKos4YAlc)
+- [0.2 सेकंड में Booking System फँस गया 😳 #shorts](https://www.youtube.com/shorts/cRyErtnzsy8)
 - [गलती किसकी? 1 कुर्सी, 2 Booking 😳 A, B या C? #shorts](https://www.youtube.com/shorts/CEzrn3hSx-Q)
 - [AI ने काम कर दिया, पर बदला क्या? 😳 OpenAI को भी आधा ही पता! #shorts](https://www.youtube.com/shorts/EaLQSCfzCrI)
 - [1 कुर्सी, 2 Booking 😳 n8n से Appointment Booking System बनाओ &lpar;Hindi&rpar;](https://www.youtube.com/watch?v=HxfspufhRNA)
-- [हर लीड का भविष्य अब AI बताएगा Hot या Cold](https://www.youtube.com/watch?v=nQZZId8n7z8)
-- [कौन सा Lead HOT है? AI बताएगा 🔥 n8n + Gemini #shorts](https://www.youtube.com/shorts/qQGLLoNV2-Y)
 <!-- YOUTUBE:END -->
 
 ➡️ **[More on my YouTube channel](https://www.youtube.com/@ambujsharma7642)**
