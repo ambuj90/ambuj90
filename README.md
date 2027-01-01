@@ -121,11 +121,11 @@ Selected sites and platforms from my [portfolio](https://ambujsharma.com/project
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [1 second की देरी, table किसकी? 😳 A, B या C? #shorts](https://www.youtube.com/shorts/Bp20X1lMJ4k)
 - [6 लोग, 1 कुर्सी: Booking किसे मिली? 🔒 #shorts](https://www.youtube.com/shorts/7EgjS_njRFY)
 - [Gemini के अंदर Claude?! 🤯 A, B या C? #shorts](https://www.youtube.com/shorts/_lnKos4YAlc)
 - [0.2 सेकंड में Booking System फँस गया 😳 #shorts](https://www.youtube.com/shorts/cRyErtnzsy8)
 - [गलती किसकी? 1 कुर्सी, 2 Booking 😳 A, B या C? #shorts](https://www.youtube.com/shorts/CEzrn3hSx-Q)
-- [AI ने काम कर दिया, पर बदला क्या? 😳 OpenAI को भी आधा ही पता! #shorts](https://www.youtube.com/shorts/EaLQSCfzCrI)
 <!-- YOUTUBE:END -->
 
 ➡️ **[More on my YouTube channel](https://www.youtube.com/@ambujsharma7642)**
